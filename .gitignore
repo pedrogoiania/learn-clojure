@@ -1,0 +1,13 @@
+# caches do editor (Calva / clojure-lsp / clj-kondo)
+**/.calva/
+**/.lsp/.cache/
+**/.clj-kondo/.cache/
+.cpcache/
+
+# REPL e build do Leiningen
+.nrepl-port
+.lein-*
+target/
+
+# macOS
+.DS_Store
